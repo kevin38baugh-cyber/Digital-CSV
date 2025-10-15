@@ -1,0 +1,251 @@
+body
+{
+  font-family: Helvetica, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 2rem;
+  padding: 2rem;
+  color: black;
+  border: 2px solid black;
+  background-color: #faf0e6;
+}
+
+
+ h1
+{
+  font-size: 3.0em;
+  text-align: center;
+  text-shadow: 4px 4px 6px black;
+  transition: color 3s;
+}
+
+h2
+{
+  font-size: 1.6rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+h3
+{
+  font-size: 1.2rem;
+}
+
+h1, h2, h3
+{
+  padding-bottom: 1rem;
+}
+
+p, li, table, form
+{
+  font-size: 0.8rem;
+}
+
+a
+{
+  text-decoration: underline;
+  color: black;
+}
+
+header section
+{
+  display: flex;
+  justify-content: space-between;
+  height: 20rem;
+}
+
+main section,
+footer section
+{
+  margin: 4rem 0;
+  border-top: 2px solid black;
+}
+
+form input,
+form textarea,
+form select
+{
+  padding: 0.1rem 0.2rem;
+  color: black;
+  border: 2px solid black;
+  background-color: #faebd7;
+}
+
+form fieldset
+{
+  margin: 0;
+  padding: 0;
+  border: black;
+}
+
+form button
+{
+  padding: 0.5rem 1rem;
+  color: black;
+  border: 4px solid black;
+  background-color: #fff5ee;
+  /* transition: background-color 3s ease; Transistion the background color over 3 seconds. */
+}
+
+form input,
+form textarea
+{
+  outline: none;
+}
+
+header section .image-container
+{
+  align-self: flex-start;
+   
+  width: 15rem;
+  height: 15rem;
+}
+
+header section .image-container img
+{
+  display: block;  
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  
+
+  object-fit: cover;
+  object-position: 100% 20%;
+}
+
+header section .name-container
+{
+  align-self: center;
+}
+
+header section .information-container
+{
+  align-self: flex-end;
+}
+
+.technologies .container
+{
+  display: flex;
+  justify-content: space-between;  
+  }
+
+.tools .container
+{
+  display: flex;
+  justify-content: space-between;
+}
+
+.tools .container
+{
+  display: flex;
+  justify-content: center;
+}
+ 
+
+.contact .form-container
+{
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.contact .text-input-container,
+.contact .select-container,
+.contact .checkbox-container
+{
+  display: flex;
+  width: 30rem;
+  margin-bottom: 1rem;
+  }
+
+.contact .text-input-container label,
+.contact .select-container label
+{
+  flex-grow: 1;
+}
+
+.contact .text-input-container input,
+.contact .text-input-container textarea,
+.contact .select-container select
+{
+  width: 20rem;
+}
+
+.contact .text-input-container textarea
+{
+  height: 10rem;
+}
+
+.contact .button-container
+{
+  display: flex;
+  justify-content: flex-end;
+
+}
+
+.contact .button-container button[type=reset]
+{
+  margin-right: 1rem;
+}
+
+
+.border-dotted
+{
+  border: 2px solid #ffffff;
+}
+
+.workexperience .container
+{
+  display: flex;
+  justify-content: center;
+}
+
+textarea:hover {
+  background-color: #002868;
+  }
+  
+  .button:active {
+  background-color: #3e8e41;
+  box-shadow: 0 5px #666;
+  transform: translateY(4px);
+}
+
+input[type="text"]:hover {
+  background-color: #bf0a31;
+}
+
+input[type=""]:hover {
+  background-color: #808080
+}
+
+.center {
+  position: absolute ;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+}
+
+h1:hover {
+  color: #faf0e6
+}
+
+img {
+  border: 4px solid black;
+}
+
+section#tools {
+  width: 50%;
+  margin: 0 auto;
+}
+
+ @media (max-width: 600px) {
+  section#contact {
+    width: 80%;
+  }
+ }
+
+  @media (min-width: 480px) {
+  section#contact {
+    width: 80%;
+  }
+ }
